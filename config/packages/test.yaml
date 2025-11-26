@@ -1,0 +1,2 @@
+test:
+  auto_register_merging_xliff_file_loader: true
